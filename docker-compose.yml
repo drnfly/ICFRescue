@@ -1,0 +1,10 @@
+version: '3'
+services:
+  icfrescue:
+    build: .
+    ports:
+      - "3000:3000"
+    volumes:
+      - ./leads:/app/leads
+    environment:
+      - PORT=3000
